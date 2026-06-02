@@ -1,0 +1,51 @@
+# =========================
+# Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Arquivos de editores
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Node.js (caso use JS com npm)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# =========================
+# Arquivos de build / temporários
+# =========================
+dist/
+build/
+.cache/
+.tmp/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Arquivos sensíveis
+# =========================
+.env
+
+# =========================
+# Arquivos de teste / backup
+# =========================
+*.bak
+*.old
+
+# =========================
+# Outros
+# =========================
+coverage/
